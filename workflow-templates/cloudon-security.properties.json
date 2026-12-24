@@ -1,0 +1,6 @@
+{
+  "name": "CloudOn Git Security Scanner",
+  "description": "Scan pull requests with CloudOn's Gitleaks and Trivy action. Run a full history scan manually when needed.",
+  "iconName": "octicon shield-check",
+  "categories": ["Security"]
+}
